@@ -1,8 +1,10 @@
 Welcome to the wilks wiki!
 
-* MVP List
-* Database Schema
-* Routes
-* Sample State
-* Component Hierarchy
-* Wireframes
+# Wilks Design Documents
+
+* [MVP List](https://github.com/francislara/wilks/wiki/mvp-list)
+* [Database Schema](https://github.com/francislara/wilks/wiki/database-schema)
+* [Routes](https://github.com/francislara/wilks/wiki/routes)
+* [Sample State](https://github.com/francislara/wilks/wiki/sample-state)
+* [Component Hierarchy](https://github.com/francislara/wilks/wiki/component-hierarchy)
+* [Wireframes](https://github.com/francislara/wilks/wiki/wireframes)
