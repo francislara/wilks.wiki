@@ -31,6 +31,8 @@
 
 ![](test-server-1.png)
 
+![](test-server-4.png)
+
 ## New Server Modal
 
 ![](new-server-modal.png)
