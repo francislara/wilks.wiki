@@ -4,7 +4,7 @@
 
 * Should I have a homepage? Short description of the app + some images and a login button that leads here
 
-![](login.png)
+![](wireframes/login.png)
 
 ![](register.png)
 
