@@ -1,4 +1,4 @@
-# Wilks Routes
+# wilks Routes
 
 ## Frontend Routes
 
@@ -6,12 +6,20 @@
 + `/register`
 + `/channels/:serverId` - server homepage
 + `/channels/:serverId/:channelId` - server channel
-+ `/channels/:userId` - current user's friends
-+ `/channels/:userId/:directMessageId` - direct message with friends
++ `/channels/@me` - current user's friends
++ `/channels/@me/:directMessageId` - directly message other users
 ---
 ## API Endpoints
 
 ### `users`
+
++ `GET api/users/@me` - Returns the current user
++ `GET api/users/:userId` - Returns a user
++ `PATCH api/users/@me` - Edits the current user
++ `GET api/users/@me/servers` - Returns the current user's servers
++ `DELETE api/users/@me/severs/:serverId` - Removes a server from the current user's server list
++ `GET api/users/@me/channels` - Returns a user's DMs
++ `POST api/users/@me/channels` - Create's a new DM channel for the current user
 
 ### `channels`
 
@@ -23,4 +31,18 @@
 + `POST api/channels/:channelId/messages` - Posts a message to a channel 
 + `PATCH api/channels/:channelId/messages/:messageId` - Edits a specific message
 + `DELETE api/channels/:channelId/messages/:messageId` - Deletes a specific message
+
+### `servers`
+
++ `POST api/servers` - Creates a new server
++ `GET api/servers/:serverId` - Returns a server
++ `PATCH api/servers/:serverId` - Edits a server
++ `DELETE api/servers/:serverId` - Deletes a server
++ `GET /api/servers/:serverId/channels` - Returns a server's list of channels
++ `POST /api/servers/:serverId/channels` - Creates a new channel for the server
++ `PATCH /api/servers/:serverId/channels` - Edit the channel list (order/name)
++ `GET /api/server/:serverId/members/:userId` - Returns a member of the server
++ `GET /api/server/:serverId/members/` - Returns a server's list of members
+
+
 
