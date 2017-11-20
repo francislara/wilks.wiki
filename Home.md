@@ -1,6 +1,6 @@
 Welcome to the wilks wiki!
 
-# Wilks Design Documents
+# wilks Design Documents
 
 * [MVP List](https://github.com/francislara/wilks/wiki/mvp-list)
 * [Database Schema](https://github.com/francislara/wilks/wiki/database-schema)
