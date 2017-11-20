@@ -5,6 +5,7 @@
   entities: {
     user: {
       id: 1,
+      username: "testuser_123",
       friends: [4, 12, 15],
       servers: [2, 3, 9],
       direct_messages: [10, 12, 15],
