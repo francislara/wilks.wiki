@@ -31,7 +31,7 @@
 
 ![](wireframes/test-server-1.png)
 
-![](wireframes/test-server-4.png)
+![](wireframes/test-server-fixed.png)
 
 ## New Server Modal
 
