@@ -4,10 +4,10 @@
 
 + `/login`
 + `/register`
-+ `/channels/:serverId` - server homepage
-+ `/channels/:serverId/:channelId` - server channel
-+ `/channels/@me` - current user's friends
-+ `/channels/@me/:directMessageId` - directly message other users
++ `/servers/:serverId` - server homepage
++ `/servers/:serverId/:channelId` - server channel
++ `/servers/@me` - current user's friends
++ `/servers/@me/:directMessageId` - directly message other users
 ---
 ## API Endpoints
 
@@ -45,4 +45,6 @@
 + `GET /api/server/:serverId/members/` - Returns a server's list of members
 
 
-
+### `session`
++ `POST /api/session` - log in
++ `DELETE /api/session` - log out
