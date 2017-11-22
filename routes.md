@@ -15,11 +15,16 @@
 
 + `GET api/users/@me` - Returns the current user
 + `GET api/users/:userId` - Returns a user
++ `POST api/users` - Creates a new user
 + `PATCH api/users/@me` - Edits the current user
 + `GET api/users/@me/servers` - Returns the current user's servers
 + `DELETE api/users/@me/severs/:serverId` - Removes a server from the current user's server list
 + `GET api/users/@me/channels` - Returns a user's DMs
 + `POST api/users/@me/channels` - Create's a new DM channel for the current user
+
+### `session`
++ `POST /api/session` - log in
++ `DELETE /api/session` - log out
 
 ### `channels`
 
@@ -45,6 +50,3 @@
 + `GET /api/server/:serverId/members/` - Returns a server's list of members
 
 
-### `session`
-+ `POST /api/session` - log in
-+ `DELETE /api/session` - log out
