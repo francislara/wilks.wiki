@@ -5,13 +5,16 @@
 | column name     | data type      | details                   |
 | :-------------- | :------------- | :------------------------ |
 | `id`              | integer        | not null, primary key     |
-| `displayname`     | string         | not null, indexed         |
+| `username`     | string         | not null, indexed         |
 | `email`           | string         | not null, indexed, unique |
 | `password_digest` | string         | not null                  |
 | `session_token`   | string         | not null, indexed, unique |
 | `img_url`         | string         |                           |
 | `created_at`      | datetime       | not null                  |
 | `updated_at`      | datetime       | not null                  |
+
++ `username` will be displayed, `email` will be used to login
+
 ----------------------------------------------------------------
 
 ## `servers`
